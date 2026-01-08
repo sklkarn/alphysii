@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec_third-elmag" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Electromagnetic Induction</title>
+  
+<introduction>
+  <p>
+    Orsted discovered that electric currents can produce magnetic fields. 
+    Faraday discovered that magnetic fields can be used to induce electric currents. 
+    It has been seen from experiments that whenever 
+   there is a change in magnetic flux linked with the closed circuit, am emf (or current) 
+   is induced in that circuit and lasts as long as this change happen. This phenomenon 
+   is known as <term>electromagnetic induction</term>. 
+   The magnetic flux through a circuit may be changed in the following ways: 
+   <ol marker="i.">
+    <li>
+      by relative motion between a magnet and the circuit,
+    </li>
+    <li>
+      by changing current in the same circuit,
+    </li>
+    <li>
+      by changing current in the neighbouring circuit, and 
+    </li>
+    <li>
+      by rotating a coil in a magnetic field.
+    </li>
+   </ol>
+  </p>
+  <p>
+    <term>Electromagnetic induction</term> is a process of producing an emf across the conductor 
+    by making a relative motion between the conductor and magnetic field. In other word, 
+    producing an emf across the conductor by placing a conductor in a changing magnetic 
+    field or moving a conductor through a stationary magnetic field. This process causes 
+    an electrical current in a conductor known as <term>induced current</term>.
+  </p>
+  <p>
+    A moving electrical charge also generates a magnetic field just as changing magnetic 
+    field induces current in a conductor. In fact, a traditional magnet is the result of 
+    the individual motion of the electrons within the individual atoms of the magnet, 
+    aligned so that the generated magnetic field is in a uniform direction as shown in 
+    <xref ref="barmagloop"/>. (In non-magnetic materials, the electrons move in such a way that the 
+    individual magnetic fields point in different directions, so they cancel each other 
+    out and the net magnetic field generated is negligible.)
+  </p>
+  <p>
+    <term>Induced emf:</term> It is a voltage produced in a coil because of the changing magnetic 
+    flux through a coil. An EMF can be induced in two ways, i.e., when an electric conductor is 
+    kept in a moving magnetic field or when the electric conductor is constantly moving within a 
+    static magnetic field.
+  </p>
+ </introduction>
+
+<subsection xml:id="subsec-faraday">
+  <title>Faraday's Law</title>
+  <p>
+    If the magnetic field changes, or if the magnet and coil are in relative motion, 
+    there will be an induced emf (and therefore current) in the coil. The instantaneous 
+    EMF (voltage) induced in a circuit is proportional to the rate of change of magnetic 
+    flux through the circuit. If <m>\Phi</m> is magnetic flux linked with the circuit at 
+    any instant of time and <m>\varepsilon</m> is an induced emf, then 
+    <me>
+      \varepsilon \propto \frac{\,\Delta \Phi}{\,\Delta  t}.
+    </me>
+    The direction of induced emf is such that it opposes the change in flux which produces it. Hence, 
+    <me>
+      \varepsilon = - \frac{\,\Delta  \Phi}{\,\Delta  t}.
+    </me>
+    The minus sign indicates the direction of the induced emf. If there are N number of 
+    turns in current loops, then 
+    <me>
+      \varepsilon = - N \frac{\,\Delta  \Phi}{\,\Delta  t}.
+    </me>
+     When the magnetic flux inside a closed loop of wire (coil) changes, emf is induced in the wire, 
+     <me>
+      |emf| = \frac{\phi_{f}-\phi_{i}}{t_{f}-ti_{i}} 
+     </me>
+     <ol marker="i.">
+      <li>
+        The induced emf generates a current in the wire, <m>I=\frac{emf}{R}</m>
+      </li>
+      <li>
+        The direction of the current is determined by the Lenz's law.
+      </li>
+     </ol>
+  </p>
+</subsection>
+
+<subsection xml:id="subsec-lenz">
+  <title>Lenz's Law</title>
+  <p>
+    An induced current always flows in a direction that opposes the change that caused it. 
+    In other word, -ve sign in Faraday's law is Lenz's contribution. The changing magnetic 
+    flux generates an emf according to Faraday, the polarity of this emf is such that it 
+    induces the current in a circuit whose magnetic field opposes the change which produces it, according to Lenz.
+  </p>
+  <figure>
+    <caption></caption>
+    <sidebyside widths="25% 25% 25% 25%">
+      <figure xml:id="lenzb">
+        <caption></caption>
+        <image source="lenzb.png"/>
+    </figure>
+        <figure xml:id="lenzc">
+            <caption></caption>
+            <image source="lenzc.png"/>
+        </figure>
+        <figure xml:id="lenzd">
+          <caption></caption>
+          <image source="lenzd.png"/>
+      </figure>
+      <figure xml:id="lenze">
+        <caption></caption>
+        <image source="lenze.png"/>
+    </figure>
+       </sidebyside>
+  </figure>
+  <p>
+    Suppose a bar magnet is moving towards a coil, then an emf is induced in the coil and 
+    current starts flowing in a circuit (coil). The direction of this induced current will 
+    be such that it opposes the motion of the magnet towards the coil. 
+  </p>
+  <p>
+     The induced emf resulting from a changing magnetic flux has a polarity that leads to 
+     an induced current whose direction is such that the induced magnetic field opposes the original flux change.
+<ol>
+  <li>
+    When the magnetic flux is increasing, a magnetic field opposing to the increasing field is generated by induced current.
+  </li>
+  <li>
+    When the magnetic flux is decreasing, a magnetic field in the same direction as the decreasing 
+    field is generated by the induced current.
+  </li>
+</ol>
+  </p>
+</subsection>
+
+<subsection xml:id="subsec-motional_emf">
+  <title>Motional Electromotive Force</title>
+  <p>
+    An emf will also be produced if a conductor moves through a magnetic field. 
+    The emf comes from the motion of charges, which are free to move in the conductor. 
+    If a rod is moving in a magnetic field positive charges collected at on edge 
+    of the conductor and negative charge at the opposite edge. 
+  </p>
+</subsection>
+
+<subsection xml:id="subsec-induced_elf">
+  <title>Induced Electric Fields</title>
+  <introduction>
+    <p>
+    
+    </p>
+  </introduction>
+
+  <subsubsection xml:id="subsubsec-eddy">
+    <title>Eddy Currents</title>
+    <p>
+      When a conductor is moved in a magnetic field, there is a force on the electrons, 
+      which then move in the metal. This movement is called an eddy current. 
+      The induced currents produce magnetic fields which tend to oppose the motion 
+      of the metal. An eddy current is a swirling current set up in a conductor in 
+      response to a changing magnetic field. According to Lenz's law the current 
+      swirls in the conductor in such a way that it opposes the changing magnetic 
+      field. To do so in a conductor, electrons swirl in a plane perpendicular 
+      to the magnetic field. As the metal enters into the magnetic field, flux 
+      starts increasing so to oppose this flux electrons of metal make loop in 
+      such a way that the induced current has magnetic field opposing the increase. 
+      As the metal plate begins leaving the magnetic field current loops on metal 
+      surface just in opposite direction to the previous loops as shown in <xref ref="eddy"/>.
+    </p>
+    <figure xml:id="eddy">
+      <caption></caption>
+      <image source="eddy.png" width="30%"/>
+  </figure>
+    <p>
+      Because of the tendency to oppose, eddy currents cause energy to be lost. 
+      Due to eddy currents kinetic energy transforms into heat energy. One of the 
+      practical applications of eddy currents is <term>magnetic braking</term>. 
+      During braking, the metal wheels are exposed to a magnetic field from an 
+      electromagnet, generating eddy currents in the wheels. The magnetic interaction 
+      between the applied field and the eddy currents acts to slow the wheels down. 
+      The faster the wheels are spinning, the stronger the effect, meaning that as 
+      the train slows the braking force is reduced, producing a smooth stopping motion. 
+    </p>
+    <p>
+      French physicist Leon Foucault in 1855 discovered eddy currents. 
+      He found that the force needed to rotate a copper disk when its rim 
+      is placed between the poles of a magnet, such as a horseshoe magnet, 
+      increases and the disk is heated by the induced eddy currents.
+    </p>
+    <p>
+      The heating effect originates from the transformation of electric energy into 
+      heat energy and is used in induction heating devices, like some cookers and welders. 
+      The resistance felt by the eddy currents in a conductor causes Joule heating and 
+      he amount of heat generated is proportional to the current squared. However, 
+      for applications like motors, generators and transformers, this heat is considered 
+      wasted energy and as such, eddy currents need to be minimized. This can be achieved by 
+      laminating the metal cores of these devices, where each core is made up of multiple 
+      insulated sheets of metal. This splits the core in many individual magnetic circuits 
+      and restricts the flow of the eddy currents through it, reducing the amount of heat 
+      generated through Joule heating.
+    </p>
+    <p>
+      Eddy currents can also be removed by cracks or slits in the conductor, 
+      which break the circuit and prevent the current loops from circulating. 
+      This means that eddy currents can be used to detect defects in materials. 
+      This is called nondestructive testing and is often used in airplanes. 
+      The magnetic field produced by the eddy currents is measured, where a 
+      change in the field reveals the presence of an irregularity; a defect 
+      will reduce the size of the eddy current, which in turn reduces the 
+       magnetic field strength.
+      </p>
+  </subsubsection>
+
+  <subsubsection xml:id="subsubsec-genertr">
+    <title>Generator</title>
+    <p>
+      A generator is a device that converts mechanical energy to electrical energy. 
+      As Faraday's law holds good for any shape of conductor moving in a magnetic field, 
+      this principle can be used to design electric dynamo or generator where a 
+      loop is rataing in a magnetic field.
+    </p>
+    <figure>
+      <caption></caption>
+      <sidebyside widths="35% 35%">
+        <figure xml:id="generator">
+          <caption></caption>
+          <image source="generator.png"/>
+      </figure>
+          <figure xml:id="gr19">
+              <caption></caption>
+              <image source="gr19.png"/>
+          </figure>
+          </sidebyside>
+    </figure>
+    <p>
+      <me>
+       \epsilon = NBA\omega\sin\omega t  = \varepsilon_{o} \sin\omega t
+      </me>
+      <m>[\because \theta = \omega t]</m>
+      where <m>\varepsilon_{o} = NBA \omega</m> =  maximum emf.
+    </p>
+    <p>
+      If this loop is part of a circuit, this emf will induce an Alternating Current (AC) in the circuit. 
+      If R is the resistance of the circuit, the induced current in the circuit is given by 
+      <me>
+        i=\frac{\varepsilon}{R}= \frac{NBA\omega}{R}\sin\omega t= i_{o}\sin\omega t
+      </me>
+      where <m>i_{o}</m> is the amplitude of the ac current.
+    </p>
+  </subsubsection>
+
+  <subsubsection xml:id="subsubsec-skineffect">
+    <title> Skin Effect</title>
+    <p>
+     When a steady current flows through a wire, it is distributed uniformly over 
+     the entire cross-section of the wire. On the other hand, when an alternating 
+     current flows through the a wire, it is concentrated mostly near the outer surface 
+     of wire rather than the uniform distribution. This effect is called skin effect of 
+     alternating current. The skin effect increases with increasing frequency. 
+     In case of very high frequency current is almost wholly confined to the surface 
+     layer of the wire. This is the reason in ac transmission current carrier wire 
+     is made out of collection of many thin insulated stranded wires rather than one 
+     thick single wire. Electromagnetic induction is the cause of skin effect.
+    </p>
+  </subsubsection>
+
+</subsection>
+
+<subsection xml:id="subsec-self_induct">
+  <title> Self-Inductance:</title>
+  <introduction>
+    <p>
+     The phenomenon of the production of induced emf in a circuit itself due to the change in current 
+     through it is called self induction and induced emf is called back emf. The delayed response of 
+     changing current in a circuit like solenoid is due to a self induction. This is because the changing 
+     magnetic flux through the solenoid produces a self-induced emf to initially oppose any changes 
+     as prescribed by Lenz's Law. This effect is known as coefficient of self-induction or <em>self-inductance</em> 
+     of the coil. Actually all circuit elements have some self-inductance. However, only coils with many turns 
+     of wire, such as in a solenoid, have substantial self-inductance.
+    </p>
+    <p>
+      Let current I is flowing through a circuit C [<xref ref="selfind"/>]. This current will set up a magnetic field 
+      and hence a magnetic flux <m>\Phi</m> is linked with the circuit. As the magnetic field 
+      at any point is proportional to the current flowing through the circuit, the magnetic 
+      flux <m>\Phi</m> linked to the circuit at any instant is also proportional to the current I 
+      flowing through it at the same instant. For any geometry of loop, the magnetic flux 
+      through the loop, produced by the current in the loop is <m>\Phi \propto I</m>   
+      <me>
+        or, \quad \Phi =L I.
+      </me>
+      The inductance L is the constant of proportionality. Its unit is henery. When the current 
+      flowing through a circuit is changed, the magnetic flux linked with the circuit also 
+      changes and induced emf is set up in the circuit. 
+    </p>
+    <figure xml:id="selfind">
+      <caption></caption>
+      <image source="selfind.png" width="15%"/>
+  </figure>
+    <p>
+         
+      <men xml:id="eqn-selfinduct1">
+        \text{or,}\quad L  = N\frac{\,d\Phi}{\,dI}
+      </men>
+      The unit of Self-Inductance is Henry, H = Wb/A. 
+    </p>
+  </introduction>
+
+  <subsubsection xml:id="subsubsec-self_solenoid">
+    <title>Self-inductance of a solenoid:</title>
+    <p>
+      Consider a solenoid of length l, cross-sectional area A, number of turns per unit length n, 
+      and current I is flowing through it then, 
+      <me>
+        B=\mu_{o}nI
+      </me>
+     <m>\Phi = B </m> (effective area of solenoid) = <m>\mu_{o}nI (nlA) = \mu_{o}n^{2} AlI,</m> 
+          but from definition,  <m>\Phi=LI.</m> 
+          <men xml:id="eqn-selfsolnd1">
+            \therefore\quad L= \mu_{o}n^{2} Al 
+          </men>
+      </p>
+  </subsubsection>
+
+
+  <subsubsection xml:id="subsubsec-maf_fieldenergy">
+    <title>Magnetic-Field Energy</title>
+    <p>
+    If i is an instantaneous current moving in a circuit like a solenoid then back emf 
+    induced in the inductor is given by 
+   
+    <me>
+       W=\frac{1}{2}Li^{2}
+    </me>
+    This energy is stored in a magnetic field of the inductor. 
+    </p>
+    <p>
+      For a solenoid 
+      <me>
+        B=\mu_{o}n i 
+      </me>
+      <me>
+        \text{or,}\quad i=\frac{B}{\mu_{o}n}
+      </me>
+      <me>
+        \therefore\quad u=\frac{U}{V} = \frac{W}{V} 
+      </me>
+      <me>
+        = \frac{\frac{1}{2}Li^{2}}{Al} = \frac{\frac{1}{2} \mu_{o} n^{2}Al}{Al}i^{2} = \frac{1}{2}\mu_{o}n^{2}i^{2}= \frac{B^{2}}{2\mu_{o}}
+      </me>
+        
+        </p>
+        <p>
+          Magnetic-Field Energy: 	(non-conservative) 
+          <me>
+            U = \frac{1}{2} LI^{2} \quad \text{(Energy in an Inductor)}
+          </me>
+          <me>
+            u = \frac{B^{2}}{2\mu_{o}}\quad \text{(Energy Density in a Magnetic Field)} 
+          </me>
+        </p>
+        <p>
+          Permeable Material: 	
+          <me>
+            \mu  = Km \mu_{o}\quad 	(Permeability)
+          </me>
+          <me>
+            u = 	\frac{B^{2}}{2\mu}\quad \text{(Energy Density in a Magnetic Field)} 
+          </me>
+            </p>
+  </subsubsection>
+</subsection>
+
+<subsection xml:id="subsec-rlc">
+  <title> R-L Circuit</title>
+  <p>
+    <ol marker="I.">
+     <li>
+    <p>
+      <term>Rise of current</term>
+      Consider a circuit containing an inductor of self-inductance L, resistance R, and 
+      a battery of constant emf E is connected with the switch s. As soon as the switch 
+      is connected to the battery current begins to flow and magnetic flux is linked with the coil. 
+      As a result a self induced emf is set up in the coil which opposes the rise of current in the 
+      circuit. Hence the current does not attain its final steady value <m>i_{o}</m> instantaneously.
+    </p>
+
+<figure>
+  <caption></caption>
+  <sidebyside widths="35% 35%">
+    <figure xml:id="RL">
+      <caption></caption>
+      <image source="RL.png"/>
+  </figure>
+      <figure xml:id="gr9">
+          <caption></caption>
+          <image source="gr9.png"/>
+      </figure>
+      </sidebyside>
+</figure>
+<p>
+ 
+ <men xml:id="eqn-rl1">
+  i = i_{o} \left[1- e^{-t/\tau}\right]
+ </men>
+   </p>
+    <p>
+      From this equation it is clear that the current in the circuit rises according to an 
+      exponential law. The quantity L/R is known  as the time constant <m>\tau</m> of L-R circuit. 
+      If L is in Henry and R is in ohms then <m>\tau</m> will be in second. If t=L/R, then 
+      <me>
+        i = i_{o} \left[1- e^{-1}\right] = 0.63  i_{o} 
+      </me>
+      i.e., the time constant of L-R circuit is the current rises to nearly two third of its maximum steady value.
+    </p>
+     </li>
+     <li>
+     <p>
+     <term> Decay of current</term>
+      When the switch is disconnected from point 1  and connected to point 2 then the current begins to decays 
+      through the resistance R from maximum its value <m>[i_{o}=\frac{E}{R}]</m> to zero. 
+      During the decay, the flux linked with the coil changes which induced an emf in the coil to 
+      oppose this decay. Hence current takes some time to reach to zero. 
+       </p>
+       <p>
+      
+        <me>
+          i = i_{o}e^{-(\frac{R}{L})t} = i_{o}e^{-(t/\tau)}
+        </me>
+              i.e., current decays exponentially. After time constant L/R, 
+              <me>
+                i=i_{o}e^{-(1)}
+              </me>
+                    Hence time constant is the time in which current in the R-L circuit falls to <m>1/e</m> 
+                    of its maximum value when the emf of the circuit is removed.
+       </p>
+     </li>
+    </ol>
+  </p>
+  </subsection>
+
+  
+  </section>
+

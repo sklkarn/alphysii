@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec_first-examplesA" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Examples A</title>
+ 
+<paragraphs>
+  <title>Coulomb's Law</title>
+  
+  <example>
+    <statement>
+      <p>
+        If <m>3.2\times10^{20}</m> electrons move through a cigarette lighter during its operation, 
+        how many coulombs of charge moved through it?
+      </p>
+    </statement>
+    <solution>
+      <p>
+        <me>
+          Q = N_{e}q_{e}
+        </me>
+        <me>
+          = (3.2\times10^{20})\times(1.6\times10^{-19}) = 51.2 \,C
+        </me>
+         </p>
+    </solution>
+  </example>
+
+    <example>
+      <statement>
+        <p>
+          How many coulombs of positive charge are there in 1.00 kg of plutonium? 
+          Given: atomic mass of plutonium atom is 244 and each plutonium atom has 94 protons.
+        </p>
+      </statement>
+      <solution>
+        <p> From eqn. <xref ref="eqn-charge1"/>
+          <me>
+            Q =  N_{e}q_{e}
+          </me>
+              <me>
+               or, \quad Q= (N_{atom})\times (Z) \times(q_{e}) 
+              </me>
+             where <m>N_{atom}</m> is number of atoms and <m>Z</m> is atomic number.
+              <me>
+            =  n \times N_{A} \times Z \times q_{e}
+            </me>
+            where <m>n</m> is number of moles and <m>N_{A}</m> is Avagadro's number.
+             </p> 
+             <p>
+             = [(Mass of material, m)/(Molar Mass, M)](Avagadro's number, <m>N_{A}</m>) (Atomic Number, Z) (Charge on electron, <m>q_{e}</m>)
+             </p>
+             <p>
+              <me>
+              or, \quad Q  = \frac{m}{M}\times (N_{A})\times Z\times  q_{e} 
+              </me>
+              Here <m>Q</m> is total charge in material, <m>M</m> is mass number, in case of elemental material value of 
+              mass number, A is same as molar mass, M.
+             </p> 
+             <p>
+              <me>
+                \therefore \quad Q_{+} = \frac{1000\,g}{244\,g/mol}\times (6.02\times 10^{23})(\#/mol)\times 94 \times (1.6\times 10^{-19}\,C)
+              </me>
+              <me>
+                =3.7\times10^{7}\,C
+              </me>
+                </p>
+      </solution>
+    </example>
+ 
+    <example>
+      <statement>
+        <p>
+          A hydrogen atom consists of a proton and an electron. If the radius of the atom is 
+          equal to the Bohr radius of <m>0.5292 \times 10^{-10} \,m</m>, what is 
+          <ol marker="a.">
+            <li>
+              the gravitational force between the two particles,
+            </li>
+            <li>
+              the electrical force between the particles, and 
+            </li>
+            <li>
+              the ratio of the electrical force to the gravitational force? 
+            </li>
+          </ol>
+          <em>Note:</em> Newton's gravitational constant, <m>G  =  6.67\times 10^{-11} \,N m^{2}/kg^{2};</m>  
+          Coulomb's Electrostatic constant, <m>k  =  9.00 \times 10^{9} \,N m^{2}/C^{2};</m> 
+          mass of proton, <m>m_{p}  =  1.67 \times 10^{-27} \,kg;</m> 	
+          mass of electron, <m>m_{e}  =  9.11\times 10^{-31} \,kg;</m> 
+          charge of proton, <m>q_{p}  =  1.60 \times 10^{-19} \,C;</m> 
+          and charge of electron, <m>q_{e}  =  -1.60 \times 10^{-19} \,C.</m>
+        </p>
+      </statement>
+      <solution>
+        <p>
+         Given: Radius of atom, <m>r  =  0.5292 \times 10^{-10} \,m.</m>
+         <ol marker="a.">
+          <li>
+            From Newton's law of gravity, 
+            <me>
+              F_{g}  =  G\frac{m_{p}m_{e}}{r^{2}}  = 3.6\times10^{-47} \,N 
+            </me>
+            </li>
+          <li>
+            From Coulomb's law of electrostatics, 
+            <me>
+              F_{e}  =  k\frac{q_{p}q_{e}}{r^{2}} = 8.23\times10^{-8}\,N 
+            </me>
+              </li>
+          <li>
+            Ratio of two forces,
+            <me>
+              R = \frac{F_{e}}{F_{g}}= 2.27\times 10^{39} 
+            </me>
+             </li>
+        </ol>
+        </p>
+      </solution>
+    </example>
+  
+
+    <example>
+      <statement>
+        <p>
+          Three charges are located along the x-axis. The first charge of <m>+1 \,\mu C </m> is located at 
+          <m>x = 0,</m> the second of <m> - 2 \,\mu C</m> is at x = 5 cm, and the third charge of <m>+3 \,\mu C </m> 
+          is located in such way that there is no electrical force on it. 
+          <ol marker="a.">
+            <li>
+              Where is the third charge located?
+            </li>
+            <li>
+              What is the electrical force on the first charge?
+            </li>
+            <li>
+              What is the electrical force on the second charge?
+            </li>
+          </ol>
+            </p>
+      </statement>
+      <solution>
+        <p>
+          Given:	<m>q_{1}  =  1.00 \times 10^{-6} \,C;	\quad	q_{2}  =  -2.00 \times 10^{-6} \,C;</m>	
+          <m>q_{3}  =  3.00 \times10^{-6} \,C; </m> <m>k  =  9.00 \times 10^{9} \,N m^{2}/C^{2};</m>
+          <m>r_{12}  =  5 \times 10^{-2} \,m.</m>
+          <image source="fig5a.png" width ="60%"> </image>
+          <ol marker="a.">
+            <li>
+              Let the charges are located in a line as shown in figure below, 
+              then magnitude of force on <m>3^{rd}</m> charge due to <m>1^{st}</m> and <m>2^{nd}</m> charges is given by 
+              <me>
+                |\vec{F}_{31}| = k\frac{q_{1}q_{3}}{r_{13}^{2}};
+              </me>
+              and 
+              <me>
+                |\vec{F}_{32}| = k\frac{q_{2}q_{3}}{r_{23}^{2}}
+              </me>
+              Since there is not net force acting on <m>3^{rd} </m> charge, [figure (a)] hence 
+              <me>
+                \vec{F}=\vec{F}_{31} + \vec{F}_{32} = 0
+              </me>
+              <me>
+                \text{or,}\quad  k\frac{q_{1}q_{3}}{r_{13}^{2}} + k\frac{q_{2}q_{3}}{r_{23}^{2}} =0  
+              </me>
+              <me>
+                \text{or,}\quad  \frac{q_{1}}{r_{13}^{2}} = - \frac{q_{2}}{r_{23}^{2}} 
+              </me>
+              <me>
+                \text{or,}\quad \frac{ 1.00 \times 10^{-6}}{x^{2}} = \frac{ 2.00 \times 10^{-6} }{(r_{12}+ x)^{2}} 
+              </me>
+              <me>
+                \text{or,}\quad  \frac{ 1}{x^{2}} = \frac{ 2}{(5 + x)^{2}} 
+              </me>
+              <me>
+                \text{or,}\quad 2x^{2} = x^{2}+10x+25
+              </me>
+              <me>
+                \text{or,}\quad x^{2} - 10x-25 =0
+              </me>
+              <me>
+                \therefore\quad x = \frac{10 \pm \sqrt{100+4\cdot1\cdot25}}{2\cdot1}  = 12.1 \,cm, -2.1 \,cm
+              </me>
+               Here we have taken x = -2.1 cm  to obtain no net force on the <m>3^{rd}</m> charge.  
+               Hence x=<m>r_{13}</m>=-2.1 cm = -0.02 m.
+            </li>
+            <li>
+              <me>
+                \vec{F}_{1}  =  \vec{F}_{12} +  \vec{F}_{13} 
+              </me>
+              <me>
+                = k\frac{q_{1}q_{2}}{r^{2}_{12}} (\hat{i})+k\frac{q_{1}q_{3}}{r^{2}_{13}} (\hat{i})
+              </me>
+              <me>
+                = 9\times 10^{-3}(800 + 7500)(\hat{i}) = 74.7 (\hat{i}) N 
+              </me>
+               here, <m>\hat{i}</m> is a unit vector along x-axis [figure (b)]. Here only magnitude of charges 
+               are taken in calculation as the direction of forces are already determined according to nature of charges. 
+            </li>
+            <li>
+              <me>
+                \vec{F}_{2}  =  \vec{F}_{21}  +  \vec{F}_{23}  = 18.2 (-\hat{i}) N  
+              </me>
+              [figure (c)]
+             </li>
+          </ol>
+        </p>
+      </solution>
+    </example>
+
+    <example>
+      <statement>
+        <p>
+          Consider the three charges <m>1 \,\mu C,</m> <m>2 \,\mu C</m> and <m>-3 \,\mu C</m> located 
+          at the three corners of a square. What is the magnitude and direction of the initial 
+          acceleration of the <m>4 \,\mu C</m> charge at the fourth corner if mass of all the 
+          charged objects are 2 kg each and are released from rest? Neglect gravity. 
+          </p>
+          <image source="fig5b.png" width="30%"> </image>
+      </statement>
+      <solution>
+          <p>
+          Given:	<m>q_{1}  =  1 \times 10^{-6} \,C;	\quad k  =  9.00\times 10^{9} \,N m^{2}/C^{2};</m>   
+          <m> q_{2}  =  2 \times 10^{-6}\,C; \quad r_{2} =  0.1 \,m;</m> <m>q_{3}  =  -3 \times 10^{-6}\,C;</m>
+          <m>r_{3} =  0.1 \,m;\quad q_{4}  =  4 \times 10^{-6}\,C;\quad m =  2 \,kg;</m>
+        </p>
+        <image source="fig5c.png" width="30%"> </image>
+        <p>
+          The direction of force <m>F_{41}</m> can be determined by 
+          <me>
+            \tan\theta  =  \frac{r_{24}}{r_{12}} \Rightarrow  \quad \theta= 45\,^{o}
+          </me>
+         <me>
+          \text{Now,}\quad  r_{14}  =  \sqrt{r^{2}_{12}+r^{2}_{24}} = 0.1414\, m 
+         </me>
+         <me>
+          \therefore\quad F_{41}  =  k\frac{q_{1}q_{4}}{r^{2}_{14}} =1.80 \,N;
+         </me>
+         <me>
+          F_{42}  =  k\frac{q_{2}q_{4}}{r^{2}_{24}} =7.20 \,N;
+         </me>
+         <me>
+          \text{and}\quad F_{43} = k\frac{q_{3}q_{4}}{r^{2}_{34}}= -10.80 \,N
+         </me>
+         Therefore force along x-axis on charge <m>q_{4}</m> is given by 
+         <me>
+          \sum F_{x} =  F_{41}\cos\theta -F_{43} = ma_{x} \Rightarrow \quad a_{x} = -4.76 \,m/s^{2}
+         </me>
+         and along y-axis is
+         <me>
+          \sum F_{y} =  F_{42} + F_{41}\sin\theta =ma_{y} \Rightarrow \quad a_{y} = 4.235 \,m/s^{2} 
+         </me>
+         <me>
+          \text{Hence}\quad a  =  \sqrt{a^{2}_{x}+a^{2}_{y}} =6.45  \,m/s^{2}
+         </me>
+         <me>
+          \text{and}\quad \tan\phi  =  \frac{a_{y}}{a_{x}} 
+         </me>
+         Therefore, <m>\phi =41^{o} </m> or, <m>139^{o} </m> from +ve x-axis.
+          </p>
+          <image source="fig5d.png" width="30%"> </image>
+      </solution>
+    </example>
+
+
+</paragraphs>
+
+
+<paragraphs>
+  <title>Electric Field</title>
+  <example>
+    <statement>
+      <p>
+        An electric dipole has a negative charge of -10 nC  at point (-1.0 m, 0) and a positive 
+        charge of  +10 nC  at point (+1.0 m, 0). What is its electric field at points 
+        <ol marker="a.">
+          <li>
+            (0,0),
+          </li>
+          <li>
+            (2 m,0)
+          </li>
+          <li>
+            (0,1 m),
+          </li>
+          <li>(2 m,-1 m)</li>
+          <li>What is the dipole moment of this dipole?</li>
+        </ol>
+         </p>
+    </statement>
+    <solution>
+      <image source="fig7.png" width="40%"> </image>
+      <p>
+        Given:	<m>q  =  10.0\times 10^{-9} \,C; \quad d  =  2.0 \,m; </m>	
+        <m>k = 9.0\times10^{9} \,N.m^{2}/C^{2}</m>
+        <ol marker="a.">
+          <li>
+            <me>
+              \vec{E_{a}}=\vec{E_{1a}}+\vec{E_{2a}}
+            </me>
+            <me>
+              \vec{E_{1a}} =k\frac{q}{r^{2}_{1a}}(-\hat{i}),\quad r_{1a} =1\,m; 
+            </me>
+            <me>
+              \vec{E_{2a}} =k\frac{-q}{r^{2}_{2a}}(\hat{i}),\quad r_{2a} =1\,m 
+            </me>
+            <me>
+              \therefore\quad \vec{E_{a}}=-180  (N/C) \hat{i}
+            </me>
+               </li>
+          <li>
+            <me>
+              \vec{E_{b}}=\vec{E_{1b}}+\vec{E_{2b}}
+            </me>
+            <me>
+              \vec{E_{1b}} =k\frac{q}{r^{2}_{1b}}\hat{i},\quad r_{1a} =1\,m;
+            </me>
+            <me>
+              \vec{E_{2b}} =k\frac{-q}{r^{2}_{2b}}\hat{i},\quad r_{2b} =3\,m 
+            </me>
+            <me>
+              \therefore\quad \vec{E_{b}}=8  (N/C) \hat{i} 
+            </me>
+               </li>
+          <li>
+            <me>
+              \vec{E_{c}}=\vec{E_{1c}}+\vec{E_{2c}}
+            </me>
+            <me>
+              \vec{E_{1c}} =k\frac{q}{r^{2}_{1c}}\left(\frac{-\hat{i}+\hat{j}}{\sqrt{2}}\right), \quad r_{1c} =\sqrt{2}\,m;
+            </me>
+            <me>
+              \vec{E_{2c}} =k\frac{-q}{r^{2}_{2c}}\left(\frac{\hat{i}+\hat{j}}{\sqrt{2}}\right), \quad r_{2c} =\sqrt{2}\,m
+            </me>
+            <me>
+              \therefore\quad \vec{E_{c}}=-63.6 (N/C)  \hat{i}
+            </me>
+               </li>
+          <li>
+            <me>
+              \vec{E_{d}}=\vec{E_{1d}}+\vec{E_{2d}}
+            </me>
+            <me>
+              \vec{E_{1c}} =k\frac{q}{r^{2}_{1d}}\left(\frac{\hat{i}-\hat{j}}{\sqrt{1^{2}+1^{2}}}\right), \quad r_{1d} = \sqrt{2}\,m;
+            </me>
+            <me>
+              \vec{E_{2d}} =k\frac{-q}{r^{2}_{2d}}\left(\frac{3\hat{i}-\hat{j}}{\sqrt{3^{2}+1^{2}}}\right), \quad r_{2d} =\sqrt{10}\,m
+            </me>
+            <me>
+              \therefore\quad \vec{E_{d}}=23.3 (N/C)  \hat{i} -29.0 (N/C) \hat{j} 
+            </me>
+            <me>
+              = 37.2 (N/C) \left(\frac{23.3\hat{i}-29.0\hat{j}}{37.2}\right)
+            </me>
+               </li>
+          <li>
+            <me>
+              \vec{p}=qd\hat{i}
+            </me>
+            <me>
+              \therefore\quad  \vec{p}=2.0\times 10^{-8}(Cm) \hat{i}
+            </me>
+               </li>
+        </ol>
+      </p>
+    </solution>
+  </example>
+
+
+  <example>
+    <statement>
+      <p>
+        A water molecule has an oxygen ion of charge -2 e  at  the origin of a coordinate system and 
+        two hydrogen ions of charge +1 e at a distance of <m>4.00\times 10^{-11} \,m</m>  
+        making angles of <m>\pm 60^{o}</m> as shown in the figure below. The molecule is in an 
+        external electric field of strength 100 N/C  directed above the x-axis at an angle of
+         <m>45^{o}.</m> 
+         <image source="fig8a.png" width="30%"> </image>
+         <ol marker="a.">
+          <li>
+            What is the dipole moment of the molecule? 
+          </li>
+          <li>
+            What is the electrical force on the oxygen molecule due to the external field. 
+          </li>
+          <li>
+            What is the torque on the molecule? 
+          </li>
+          <li>
+            What is the potential energy due to the dipole moment of the molecule? 
+          </li>
+             </ol>
+              </p>
+    </statement>
+    <solution>
+      <image source="fig8b.png" width="30%"> </image>
+      <p>
+        Given: <m> q = 2 e; \quad  e = 1.60\times 10^{-19} \,C; \quad d = 4.00\times 10^{-11} \,m; </m>	
+        <m>\theta = 60^{o};  \quad \phi = 45^{o}; \quad  E= 100 (N/C).</m>
+        <ol marker="a.">
+          <li>
+            <me>
+              \vec{p}=\vec{p_{1}}+\vec{p_{2}}
+            </me>
+            <me>
+              \vec{p_{1}} =  e d(\cos\theta\hat{i}+\sin\theta \hat{j});
+            </me>
+            <me>
+              \vec{p_{2}} =  e d(\cos\theta\hat{i}-\sin\theta \hat{j});
+            </me>
+            <me>
+              \vec{p}=2e d\cos\theta \hat{i}=6.40\times 10^{-30}\,Cm \hat{i}
+            </me>
+             </li>
+          <li>
+            <me>
+              F = q\vec{E} 
+            </me>
+            <me>
+              \vec{E} =  E(\cos\phi\hat{i}+\sin\phi \hat{j});
+            </me>
+            <me>
+              \vec{F} = 2.26\times 10^{-17}\,N(\hat{i}+ \hat{j}) 
+            </me>
+              </li>
+          <li>
+            <me>
+              \tau=\vec{p}\times\vec{E} 
+            </me>
+            <me>
+              \vec{p}=p\hat{i}; 
+            </me>
+            <me>
+              \vec{E}=E\cos\phi\hat{i}+E\sin\phi \hat{j};
+            </me>
+            <me>
+              \tau= \begin{bmatrix}
+       \hat{i} &amp; \hat{j} &amp; \hat{k}\\
+       p &amp; 0 &amp; 0 \\
+       E \cos \phi &amp; E\sin \phi &amp; 0
+       \end{bmatrix} = pE\sin\phi \hat{k}=4.53\times 10^{-28} \,Nm\hat{k}
+            </me>
+               </li>
+          <li>
+           <me>
+            U = -\vec{p}\cdot\vec{E} = -pE = -4.53\times 10^{-28} \,J
+           </me>
+              </li>
+             </ol>	
+      </p>
+    </solution>
+  </example>
+
+
+
+
+  <conclusion>
+    <p>
+      <term>Summary:</term> 
+       <ol marker="i.">
+          <li>
+            Electric field due to point charge, 
+            <men xml:id="eqn-disc1">
+              E = \frac{kQ}{r^{2}}
+            </men>
+             along radial direction, i.e., <m>E\propto\frac{1}{r^{2}}.</m>
+          </li>
+          <li>
+            Electric field due to charged rod, 
+            <men xml:id="eqn-disc2">
+              E = \frac{2k\lambda}{x}
+            </men>
+             along perpendicular to the rod  ie., <m>E\propto\frac{1}{x}.</m>
+          </li>
+          <li>
+            Electric field due to charged plane, 
+            <men xml:id="eqn-disc3">
+              E = 2\pi\sigma k = \frac{2\pi\sigma}{4\pi\epsilon_{o}}= \frac{\sigma}{2\epsilon_{o}}  = constant  
+            </men>
+            and directed along perpendicular to the disc, ie., <m>E</m> is independent of the distance 
+            between the disc and point of consideration as long as the point is near to the plane.
+          </li>
+        </ol>
+       </p>   
+  </conclusion>
+ 
+   
+  <example>
+    <statement>
+      <p>
+        Find the electric field at a point due to two oppositely charged infinite sheets.
+      </p>
+    </statement>
+    <solution>
+      <image source="fig13.png" width="35%"> </image>
+      <p>
+        The electric field outside a uniformly charged infinite sheet is 
+        <me>
+          E = \sigma/2\epsilon_{o}
+        </me>
+         where <m> \sigma </m> is the charge density <xref ref="eqn-disc3"/>. 
+      </p>
+      <p>
+        <ol marker="a.">
+          <li>
+            Outside the two sheets, the electric field contributions due to the two sheets are equal 
+            and opposite as shown in the figure. Therefore, they cancel one another producing 
+            <m>E = 0.</m> 
+          </li>
+          <li>
+            Between the two sheets, the electric field contributions due to the two sheets are equal 
+            and parallel as shown in the figure. Therefore, they add to one another producing 
+            <me>
+              E=\sigma/\epsilon_{o}
+            </me>
+             directed away from the positive sheet and toward the negative sheet.
+          </li>
+        </ol>
+      </p>
+    </solution>
+  </example>
+
+  <example>
+    <statement>
+      <p>
+        A charge  q = +200 nC  is located on a small object attached to a light string of length 1 m 
+        attached to the top of a thin vertical rod of length 2 m as shown in figure below. 
+        A charge  Q = +100 nC  is distributed uniformly throughout the rod. Due to electrostatic repulsion 
+        the string makes an angle <m>\theta = 5^{o}.</m> What is the mass of the hanging object?
+      </p>
+      <image source="fig22.png" width="30%"> </image>
+    </statement>
+    <solution>
+         <p>
+          Given: <m> q = 2.00\times 10^{-7} \,C; \quad L = 1 \,m; </m> 
+          <m>Q = 1.00\times 10^{-7} \,C; \quad \theta = 5^{o};</m> <m>\epsilon_{o} =  8.85 \times 10^{-12} \,C^{2}/N.m^{2}</m>
+      </p>
+      <p>
+        <me>
+          F_{x} = F-T\sin\theta =0
+        </me>
+        <me>
+          F_{y} = T\cos\theta - W = 0
+        </me>
+        <me>
+          \lambda=\frac{Q}{2L} =5.00\times10^{-8} \,C/m
+        </me>
+        <me>
+          r=L\sin\theta =0.08716 \,m 
+        </me>
+        <me>
+          E=\frac{2k\lambda}{r} =1.032\times 10^{4} \,N/C
+        </me>
+        <me>
+          F=qE =2.063\times 10^{-3} \,N
+        </me>
+        <me>
+          T=2.367\times10^{-2}\,N
+        </me>
+        <me>
+          \therefore\quad m =2.406\times10^{-3}\,kg
+        </me>
+           </p>
+    </solution>
+  </example>
+</paragraphs>
+
+</section>

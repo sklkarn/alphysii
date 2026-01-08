@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec_third-magS" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Sources of Magnetic Fields</title>
+  
+
+  <introduction>
+    <p>
+      
+    </p>
+  </introduction>
+
+  <subsection xml:id="subsec-magfld_movcharge">
+    <title> Magnetic Field of a Moving Charge: </title>
+    <introduction>
+      <p>
+       	<me>
+          \vec{B} =\frac{\mu_{o}}{4\pi}\frac{q\vec{v}\times\hat{r}}{r^{2}}  \quad 	(Vector)
+        </me>
+        <me>
+          B =\frac{\mu_{o}}{4\pi}\frac{qv\sin\phi}{r^{2}}  \quad    	(Magnitudes) 
+        </me>
+            </p>
+    </introduction>
+
+    <subsubsection xml:id="subsubsec-free_permblt">
+      <title>Permeability of Free Space, <m>\mu_{o}</m></title>
+      <p>
+        The property of space which permit magnetic flux to pass through it is known as permeability. 
+        It is a measure of relative increase or decrease in the resultant magnetic field inside 
+        a material compared with the magnetizing field H in which the given material is located. 
+        It is a constant of proportionality that exists between magnetic induction (magnetic 
+        flux density) B and magnetic field intensity (magnetizing field) H. For free space 
+        <me>
+          \mu_{o}= 4\pi\times10^{-7} \,W_{b}/A.m 
+        </me>
+         	<me>
+            = 4\pi\times10^{-7} \,Henry/m = 1.2566\times10^{-6} \,H/m 
+          </me>
+          	<me>
+              c =\frac{1}{\sqrt{\epsilon_{o}\mu_{o}}}
+            </me>
+           Materials may be classified magnetically on the basis of their permeabilities. 
+           Materials that cause the lines of flux to move farther apart, resulting in a 
+           decrease in magnetic flux density compared with a vacuum, are called <term>diamagnetic</term>. 
+           Materials that concentrate magnetic flux by a factor of more than 1 but less than or equal 
+           to 10 are called <term>paramagnetic</term>; materials that concentrate the flux by a 
+           factor of more than 10 are called <term>ferromagnetic</term>. The  permeability 
+           factors of some substances change with rising or falling temperature, or with the intensity 
+           of the applied magnetic field. Permeability is often expressed in relative, rather than in 
+           absolute, terms. If <m>\mu_{o}</m> be the permeability of free space, <m> \mu</m> be the 
+           permeability of the given substance, then the relative permeability, <m>\mu_{r} </m>, is given by:
+           <me>
+            \mu_{r} = \frac{\mu}{\mu_{o}} 
+           </me>
+             </p>
+    </subsubsection>
+
+    <subsubsection xml:id="subsubsec-biot_savrt">
+      <title>Magnetic Field of a Current Element (Biot Savart Law)</title>
+      <p>
+        Magnetic field, <m>B</m> due to a current element of length, <m>l</m> is given by
+        <me>
+          \vec{B} =\frac{\mu_{o}}{4\pi}\frac{I\vec{l}\times\hat{r}}{r^{2}} 
+        </me>
+        where <m>\hat{r}</m> is a unit vector along the direction of <m>\vec{r}.</m> 
+       
+            </p>
+    </subsubsection>
+
+    <subsubsection xml:id="subsubsec-stwire_magf">
+      <title>Magnetic Field of a straight wire</title>
+      <p>
+        <me>
+          \vec{B} =\frac{\mu_{o}I}{4\pi}\frac{2a}{x\sqrt{x^{2}+a^{2}}}  \quad  	\text{(Right Hand Rule)} 
+        </me>
+        <me>
+          B = \frac{\mu_{o}I}{2\pi r}\quad  	\text{(Right Hand Rule)}
+        </me>
+             </p> 
+             <figure>
+              <caption></caption>
+              <sidebyside widths="35% 25%">
+                <figure xml:id="fig51">
+                  <caption></caption>
+                  <image source="fig51.png"/>
+              </figure>
+                  <figure xml:id="rtgripmag">
+                      <caption></caption>
+                      <image source="rtgripmag.png"/>
+                  </figure>
+                   </sidebyside>
+            </figure>
+          
+          <p>
+            <ol marker="a.">
+              <li>
+                <me>
+                  B =  =\frac{\mu_{o}I}{4\pi} \left[\frac{2a}{x\sqrt{x^{2}+a^{2}}}\right] 
+                </me>
+                </li>
+              <li> 
+                When <m> x \lt \lt a</m> (ie., for infinitely long wire) then <m> 1 \lt \lt \frac{a}{x} </m>, hence
+               <me>
+                   B=  \frac{\mu_{o}I }{2\pi x} 
+                </me>
+                  </li> 
+                  <li>
+                    When <m> x \gt \gt a</m> then <m>\frac{x}{a} \gt \gt 1</m>, hence  
+                    <me>
+                      B =  \frac{\mu_{o}I }{2\pi} \frac{a}{x^{2}} \simeq 0 
+                    </me>
+                      </li>
+            </ol>
+                 </p>
+    </subsubsection>
+
+
+
+    <subsubsection xml:id="subsubsec-solenoid_curnt">
+      <title>Magnetic field at a point due to current carrying solenoid</title>
+      <p>
+        Solenoid is a long wire wound in a closed-packed helix which behaves as a 
+        magnet when carrying an electric current. Magnetic field is directed along 
+        the axis of solenoid and can be determined by right hand grip rule [<xref ref="subsubsec-solenoid"/>].
+      </p>
+     
+      <figure xml:id="solenoid2">
+        <caption></caption>
+        <image source="solenoid2.png" width="50%"/>
+    </figure>
+    
+        <p>
+        
+          <me>
+            B=\frac{\mu_{o}nI}{2}
+          </me>
+          Thus for a long solenoid the magnetic field at the ends is half of that at the middle of the solenoid.
+        </p>
+    </subsubsection>
+  </subsection>
+  </section>
+
